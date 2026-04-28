@@ -8,8 +8,8 @@ Google Cloud recently updated its interface and launched **Cloud Functions (2nd 
 
 1.  Open the **GCP Console** and search for **"Cloud Storage"**.
 2.  Click **Create**.
-3.  **Name your bucket**: `cloud-snippet-storage-yourname` (must be unique).
-4.  **Location type**: Choose **Region** (Select one close to you, e.g., `us-central1`).
+3.  **Name your bucket**: `cloud-snippet-storage` (must be unique).
+4.  **Location type**: Choose **Region** (e.g., `us-central1`).
 5.  **Storage class**: Standard.
 6.  **Public access**: 
     *   **Uncheck** "Enforce public access prevention on this bucket".
