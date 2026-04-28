@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudSnippet | Fast Serverless Sharing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glow-container">
+        <div class="glow-orb"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            <span class="logo-text">CloudSnippet</span>
+        </div>
+        <div class="nav-badge">Google Cloud Serverless</div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <h1>Share Code & Text <span class="gradient-text">Instantly.</span></h1>
+            <p>Paste your text, get a link, and share it with the world. Powered by GCS & Cloud Functions.</p>
+        </header>
+
+        <section class="editor-section">
+            <div class="editor-card">
+                <div class="editor-header">
+                    <div class="dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="editor-title">new_snippet.txt</div>
+                </div>
+                <textarea id="snippetInput" placeholder="Paste your code, notes, or messages here..." spellcheck="false"></textarea>
+                <div class="editor-footer">
+                    <button id="shareButton" class="btn-primary">
+                        <span class="btn-icon">🔗</span> Generate Share Link
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+            <div class="result-card">
+                <div class="success-header">
+                    <span class="success-icon">🎉</span>
+                    <h3>Snippet Saved!</h3>
+                </div>
+                <div class="link-box">
+                    <input type="text" id="shareLink" readonly>
+                    <button id="copyButton">Copy Link</button>
+                </div>
+                <p class="expiry-note">This link is hosted directly on your Google Cloud Storage bucket.</p>
+            </div>
+        </section>
+
+        <section class="architecture-minimal">
+            <h3>How it works</h3>
+            <div class="arch-steps">
+                <div class="step"><span>1</span><p>Cloud Function receives text</p></div>
+                <div class="step"><span>2</span><p>GCS saves snippet</p></div>
+                <div class="step"><span>3</span><p>Storage hosts the link</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Built with Google Cloud Services · 2026</p>
+    </footer>
+
+    <div id="toast" class="toast">Link Copied!</div>
+    <script src="app.js"></script>
+</body>
+</html>
